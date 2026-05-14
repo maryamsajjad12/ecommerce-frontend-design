@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web grid view</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    
+
+    <link rel="stylesheet" href="../css/gridview.css">
+</head>
+<body>
+ 
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+
+                <!-- Brand Logo -->
+                <a href="#" class="logo">
+                    <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <span>Brand</span>
+                </a>
+
+                <!-- Search Bar with Category Dropdown -->
+                <div class="search-container">
+                    <input type="text" placeholder="Search">
+                    <select class="category-dropdown">
+                        <option>All category</option>
+                    </select>
+                    <button class="search-btn">Search</button>
+                </div>
+
+                <div class="header-actions">
+    <a href="index.html" class="action-item"> <i class="fas fa-user"></i>
+        <span>Profile</span>
+    </a>
+    <a href="gridview.html" class="action-item">
+        <i class="fas fa-heart"></i>
+        <span>Orders</span>
+    </a>
+    <a href="cart.html" class="action-item">
+        <i class="fas fa-shopping-cart"></i>
+        <span>My cart</span>
+    </a>
+</div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <div class="container nav-flex">
+
+            <!-- Primary nav links -->
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-bars"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Help <i class="fas fa-chevron-down"></i></a></li>
+            </ul>
+
+            <!-- Language and shipping country selector -->
+            <div class="nav-selectors">
+                <span>English, USD <i class="fas fa-chevron-down"></i></span>
+                <span style="margin-left: 20px;">
+                    Ship to <img src="../Layout1/Image/flags/f1.png" class="flag-img"> 
+
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+
+        </div>
+    </nav>
+
+  
+    <div class="container">
+
+        <!-- Breadcrumb Trail -->
+        <div class="breadcrumbs">
+            <a href="#">Home</a> <i class="fas fa-chevron-right"></i>
+            <a href="#">Clothings</a> <i class="fas fa-chevron-right"></i>
+            <a href="#">Men's wear</a> <i class="fas fa-chevron-right"></i>
+            <span>Summer clothing</span>
+        </div>
+
+        <!-- Two-column layout: Sidebar + Main Content -->
+        <div class="listing-layout">
+
+            <aside class="sidebar">
+
+    <details class="filter-group" open>
+        <summary>Category <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <ul class="nav-list">
+                <li><a href="#">Mobile accessory</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Smartphones</a></li>
+                <li><a href="#">Modern tech</a></li>
+            </ul>
+        </div>
+    </details>
+
+    <details class="filter-group" open>
+        <summary>Brands <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="check-box-list">
+                <label><input type="checkbox" class="filter-checkbox" data-name="Samsung">Samsung</label>
+                <label><input type="checkbox" class="filter-checkbox" data-name="Apple">Apple</label>
+                <label><input type="checkbox" class="filter-checkbox" data-name="Huawei">Huawei</label>
+                <label><input type="checkbox" class="filter-checkbox" data-name="Pocco">Pocco</label>
+                <label><input type="checkbox" class="filter-checkbox" data-name="Lenovo">Lenovo</label>
+            </div>
+        </div>
+    </details>
+
+    <details class="filter-group" open>
+        <summary>Features <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="check-box-list">
+                 <label><input type="checkbox" class="filter-checkbox" data-name="Metallic">Metallic</label>
+                 <label><input type="checkbox" class="filter-checkbox" data-name="Plastic cover">Plastic cover</label>
+                 <label><input type="checkbox" class="filter-checkbox" data-name="8GB RAM">8GB RAM</label>
+                 <label><input type="checkbox" class="filter-checkbox" data-name="Super power">Super power</label>
+                 <label><input type="checkbox" class="filter-checkbox" data-name="Large Memory">Large Memory</label>
+            </div>
+            <a href="#" class="see-all-blue">See all</a>
+        </div>
+    </details>
+
+    <details class="filter-group" open>
+        <summary>Price range <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="price-inputs-flex">
+                <div>
+                    <span class="label-text">Min</span>
+                    <input type="number" placeholder="0">
+                </div>
+                <div>
+                    <span class="label-text">Max</span>
+                    <input type="number" placeholder="999999">
+                </div>
+            </div>
+            <button class="btn-apply-filter">Apply</button>
+        </div>
+    </details>
+
+    <details class="filter-group" open>
+        <summary>Condition <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="check-box-list">
+                <label><input type="radio" name="cond"> Any</label>
+                <label><input type="radio" name="cond"> Refurbished</label>
+                <label><input type="radio" name="cond"> Brand new</label>
+            </div>
+        </div>
+    </details>
+
+    <details class="filter-group" open>
+        <summary>Ratings <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="check-box-list">
+                <label>
+                    <input type="checkbox"> 
+                    <span class="star-color"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                </label>
+                <label>
+                    <input type="checkbox"> 
+                    <span class="star-color"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
+                </label>
+                <label>
+                    <input type="checkbox"> 
+                    <span class="star-color"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
+                </label>
+                <label>
+                    <input type="checkbox"> 
+                    <span class="star-color"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
+                </label>
+            </div>
+        </div>
+    </details>
+    <details class="filter-group" open>
+        <summary>Manufacturer <i class="fas fa-chevron-up arrow"></i></summary>
+        <div class="drop-content">
+            <div class="checkbox-stack">
+                <label><input type="checkbox"> Samsung</label>
+                <label><input type="checkbox"> Apple</label>
+                <label><input type="checkbox"> Huawei</label>
+                <label><input type="checkbox"> Pocco</label>
+                <label><input type="checkbox"> Lenovo</label>
+            </div>
+        </div>
+    </details>
+</aside>
+
+            <main class="main-content">
+
+                <!-- Top bar: result count, verified toggle, sort, view switch -->
+                <div class="top-bar">
+                    <div>12,911 items in <b>Mobile accessory</b></div>
+                    <div class="top-bar-right">
+                        <label style="font-size:14px;"><input type="checkbox" checked> Verified only</label>
+                        <select><option>Featured</option></select>
+                        <div class="view-toggle">
+                            <i class="fas fa-th"></i>
+                            <i class="fas fa-bars active"></i>
+                        </div>
+                    </div>
+                </div>
+               <div class="selected-filters-container">
+    <div id="active-chips" class="chips-wrapper">
+        </div>
+    <button id="clear-all-btn" class="clear-all-text" style="display: none;">Clear all filter</button>
+</div>
+               <section class="grid-layout">
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/image 33.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+                <span class="old-price">$1128.00</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/phone1.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+                 <span class="old-price">$1128.00</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">5.9</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/phone.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/image 32.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/6.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+                 <span class="old-price">$1128.00</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/phone1.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/image 34.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+                 <span class="old-price">$1128.00</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/8.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+                 <span class="old-price">$1128.00</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+    <div class="grid-card">
+        <button class="wish-icon"><i class="far fa-heart"></i></button>
+        <div class="card-img">
+            <img src="../Image/tech/image 33.png" alt="Product">
+        </div>
+        <div class="card-details">
+            <div class="price-line">
+                <span class="new-price">$99.50</span>
+            </div>
+            <div class="rating-line">
+                <span class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </span>
+                <span class="score">7.5</span>
+            </div>
+            <p class="p-name">GoPro HER06 4K Action Camera - Black</p>
+        </div>
+    </div>
+    </section>
+   <div class="pagination-container">
+    <div class="show-items">
+        <span>Show</span>
+        <select>
+            <option>10</option>
+            <option>20</option>
+        </select>
+    </div>
+
+    <div class="page-numbers">
+        <button class="arrow-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="page-link active">1</button>
+        <button class="page-link">2</button>
+        <button class="page-link">3</button>
+        <button class="arrow-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+</div>
+    </main>
+    </div>
+    </div>
+    
+
+                <section class="newsletter-section">
+        <div class="container">
+            <h2>Subscribe on our newsletter</h2>
+            <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+            <div class="newsletter-form">
+                <div class="input-with-icon">
+                    <i class="far fa-envelope"></i>
+                    <input type="email" placeholder="Email">
+                </div>
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-main">
+        <div class="footer-grid">
+
+            <!-- Brand: Logo + tagline + social links -->
+            <div class="footer-brand">
+                <a href="#" class="logo-footer">
+                    <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <span>Brand</span>
+                </a>
+                <p class="brand-text">Best information about the company goes here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- About links -->
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Partnership links -->
+            <div class="footer-col">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Information / support links -->
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <!-- User account links -->
+            <div class="footer-col">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <!-- App download badges -->
+            <div class="footer-col">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <img src="../Layout/Misc/market-button.png" alt="App Store">
+                <img src="../Layout/Misc/Group.png" alt="Google Play">
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Footer Bottom Bar: copyright + language selector -->
+    <div style="background:#EFF2F4; padding:20px 0; border-top:1px solid var(--gray-border);">
+        <div class="container" style="display:flex; justify-content:space-between; font-size:14px; color:#606060;">
+            <p>© 2023 Ecommerce.</p>
+            <div>
+                <img src="../Layout1/Image/flags/US@2x.png" class="flag-img">  English
+                <i class="fas fa-chevron-up"></i>
+            </div>
+        </div>
+    </div>
+    <script>
+    
+    const checkboxes = document.querySelectorAll('.filter-checkbox');
+    const chipsContainer = document.getElementById('active-chips');
+    const clearAllBtn = document.getElementById('clear-all-btn');
+
+    function updateChips() {
+        if (!chipsContainer) return;
+        chipsContainer.innerHTML = ''; 
+        let hasActive = false;
+
+        checkboxes.forEach(checkbox => {
+            if (checkbox.checked) {
+                hasActive = true;
+                const filterName = checkbox.getAttribute('data-name');
+                
+                
+                const chip = document.createElement('div');
+                chip.className = 'filter-chip';
+                chip.innerHTML = `${filterName} <i class="fas fa-times close-icon"></i>`;
+              
+                chip.querySelector('.close-icon').onclick = () => {
+                    checkbox.checked = false;
+                    updateChips();
+                };
+                
+                chipsContainer.appendChild(chip);
+            }
+        });
+
+      
+        if (clearAllBtn) clearAllBtn.style.display = hasActive ? 'block' : 'none';
+    }
+
+  
+    checkboxes.forEach(cb => cb.addEventListener('change', updateChips));
+
+    if (clearAllBtn) {
+        clearAllBtn.onclick = () => {
+            checkboxes.forEach(cb => cb.checked = false);
+            updateChips();
+        };
+    }
+
+    updateChips();
+</script>
+<script src="../js/app.js"></script>
+</body>
+</html>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Header search bar (styled-only, per Week-3 spec) ---------- */
+  document.querySelectorAll('.search-container, .search-wrapper, form').forEach(function (form) {
+    var input = form.querySelector('input[type="text"], input:not([type])');
+    var btn   = form.querySelector('.search-btn, button[type="submit"]');
+    if (!input || !btn) return;
+    function onSearch(e) {
+      if (e) e.preventDefault();
+      var q = (input.value || '').trim();
+      if (!q) { input.focus(); input.placeholder = 'Please enter a search term'; return; }
+     
+      btn.textContent = 'Searching…';
+      setTimeout(function () { btn.textContent = 'Search'; }, 700);
+      console.log('[search] query =', q);
+    }
+    btn.addEventListener('click', onSearch);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') onSearch(e); });
+  });
+
+ 
+  document.querySelectorAll('.newsletter-form, .newsletter-section').forEach(function (form) {
+    var emailInput = form.querySelector('input[type="email"], input[type="text"]');
+    var btn = form.querySelector('button');
+    if (!emailInput || !btn) return;
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var v = (emailInput.value || '').trim();
+      if (!EMAIL_RE.test(v)) {
+        emailInput.style.borderColor = '#E53935';
+        emailInput.focus();
+        alert('Please enter a valid email address.');
+        return;
+      }
+      emailInput.style.borderColor = '#00B517';
+      btn.textContent = 'Subscribed ✓';
+      btn.disabled = true;
+      setTimeout(function(){ btn.textContent = 'Subscribe'; btn.disabled = false;
+                              emailInput.value=''; emailInput.style.borderColor=''; }, 2000);
+    });
+  });
+
+  /* ---------- Cart badge (count from localStorage) + nav cart link ---------- */
+  function getCart() { try { return JSON.parse(localStorage.getItem('myCart')) || []; } catch(_) { return []; } }
+  function cartCount() { return getCart().reduce(function(s,i){ return s + (i.quantity||1); }, 0); }
+  document.querySelectorAll('a, .nav-icon-item, .icon-item').forEach(function (el) {
+    var t = (el.textContent || '').toLowerCase();
+    if (t.indexOf('my cart') !== -1 || t.indexOf('cart') !== -1) {
+      if (el.tagName === 'A' && (!el.getAttribute('href') || el.getAttribute('href') === '#')) {
+        el.setAttribute('href', 'cart.html');
+      }
+      var n = cartCount();
+      if (n > 0 && !el.querySelector('.cart-count-badge')) {
+        var b = document.createElement('span');
+        b.className = 'cart-count-badge';
+        b.textContent = n;
+        b.style.cssText = 'background:#E53935;color:#fff;border-radius:999px;padding:1px 6px;font-size:11px;margin-left:4px;';
+        el.appendChild(b);
+      }
+    }
+  });
+})();
+</script>

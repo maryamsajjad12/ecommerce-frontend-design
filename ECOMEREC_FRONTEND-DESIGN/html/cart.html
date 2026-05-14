@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+        Brand
+    </a>
+  <div class="header-actions">
+    <a href="index.html" class="action-item"> <i class="fas fa-user"></i>
+        <span>Profile</span>
+    </a>
+    <a href="gridview.html" class="action-item">
+        <i class="fas fa-heart"></i>
+        <span>Orders</span>
+    </a>
+    <a href="cart.html" class="action-item">
+        <i class="fas fa-shopping-cart"></i>
+        <span>My cart</span>
+    </a>
+</div>
+</header>
+
+<div class="page-wrapper">
+    <div class="page-title" id="cart-title">My cart (3)</div>
+
+    <div class="cart-layout">
+
+        <div class="cart-panel">
+
+            <div class="cart-item" data-id="1" data-price="78.99">
+
+                <!-- Replace src with your product image -->
+                <img class="cart-img"
+                     src="Image/tech/phone.png"
+                     alt="T-shirt blue">
+
+                <div class="cart-item-info">
+                    <div class="cart-item-title">T-shirts with multiple colors, for men and lady</div>
+                    <div class="cart-item-meta">Size: medium, Color: blue, Material: Plastic</div>
+                    <div class="cart-item-seller">Seller: Artel Market</div>
+                    <div class="cart-item-actions">
+                        <button class="btn-remove" onclick="removeItem(this)">Remove</button>
+                        <button class="btn-save"   onclick="saveForLater(this)">Save for later</button>
+                    </div>
+                </div>
+
+                <div class="cart-item-right">
+                    <div class="cart-item-price">$78.99</div>
+                    <div class="qty-select">
+                        Qty:
+                        <select onchange="updateTotals()">
+                            <option>1</option><option>2</option><option>3</option>
+                            <option>4</option><option>5</option><option>6</option>
+                            <option>7</option><option>8</option><option selected>9</option><option>10</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Cart Item 2 ─────────────────────────────────── -->
+            <div class="cart-item" data-id="2" data-price="39.00">
+
+                <!-- Replace src with your product image -->
+                <img class="cart-img"
+                     src="../Image/tech/image 32.png"
+                     alt="T-shirt backpack">
+
+                <div class="cart-item-info">
+                    <div class="cart-item-title">T-shirts with multiple colors, for men and lady</div>
+                    <div class="cart-item-meta">Size: medium, Color: blue, Material: Plastic</div>
+                    <div class="cart-item-seller">Seller: Best factory LLC</div>
+                    <div class="cart-item-actions">
+                        <button class="btn-remove" onclick="removeItem(this)">Remove</button>
+                        <button class="btn-save"   onclick="saveForLater(this)">Save for later</button>
+                    </div>
+                </div>
+
+                <div class="cart-item-right">
+                    <div class="cart-item-price">$39.00</div>
+                    <div class="qty-select">
+                        Qty:
+                        <select onchange="updateTotals()">
+                            <option>1</option><option>2</option><option selected>3</option>
+                            <option>4</option><option>5</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Cart Item 3 ─────────────────────────────────── -->
+            <div class="cart-item" data-id="3" data-price="170.50">
+
+                <!-- Replace src with your product image -->
+                <img class="cart-img"
+                     src="../Image/tech/image 33.png"
+                     alt="T-shirt lamp">
+
+                <div class="cart-item-info">
+                    <div class="cart-item-title">T-shirts with multiple colors, for men and lady</div>
+                    <div class="cart-item-meta">Size: medium, Color: blue, Material: Plastic</div>
+                    <div class="cart-item-seller">Seller: Artel Market</div>
+                    <div class="cart-item-actions">
+                        <button class="btn-remove" onclick="removeItem(this)">Remove</button>
+                        <button class="btn-save"   onclick="saveForLater(this)">Save for later</button>
+                    </div>
+                </div>
+
+                <div class="cart-item-right">
+                    <div class="cart-item-price">$170.50</div>
+                    <div class="qty-select">
+                        Qty:
+                        <select onchange="updateTotals()">
+                            <option selected>1</option><option>2</option><option>3</option>
+                            <option>4</option><option>5</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart footer: navigation buttons -->
+            <div class="cart-footer">
+                <button class="btn-back-shop" onclick="window.location.href='gridview.html'">
+                    <i class="fas fa-arrow-left"></i> Back to shop
+                </button>
+                <button class="btn-remove-all" onclick="removeAllItems()">Remove all</button>
+            </div>
+        </div>
+
+        <!-- RIGHT: Order summary -->
+        <div class="summary-panel">
+
+            <!-- Coupon code card -->
+            <div class="coupon-card">
+                <div class="coupon-label">Have a coupon?</div>
+                <div class="coupon-row">
+                    <input class="coupon-input" id="coupon-input" type="text" placeholder="Add coupon">
+                    <button class="btn-apply-coupon" onclick="applyCoupon()">Apply</button>
+                </div>
+                <div class="coupon-msg" id="coupon-msg"></div>
+            </div>
+
+            <!-- Price breakdown + checkout -->
+            <div class="totals-card">
+                <div class="totals-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$1403.97</span>
+                </div>
+                <div class="totals-row">
+                    <span>Discount:</span>
+                    <span class="discount" id="discount">- $60.00</span>
+                </div>
+                <div class="totals-row">
+                    <span>Tax:</span>
+                    <span class="tax" id="tax">+ $14.00</span>
+                </div>
+                <div class="totals-total">
+                    <span>Total:</span>
+                    <span id="total">$1357.97</span>
+                </div>
+
+                <!-- Green checkout button -->
+                <button class="btn-checkout" onclick="checkout()">Checkout</button>
+
+                <!-- Payment method icons -->
+                <div class="payment-icons">
+                    <!-- Replace these with actual payment logo images if you have them -->
+                    <!-- e.g. <img src="../Image/payments/visa.png" class="pay-badge" alt="Visa"> -->
+                    <span class="pay-pill" style="background:#1a1f71;">AMEX</span>
+                    <span class="pay-pill" style="background:#eb001b;">MC</span>
+                    <span class="pay-pill" style="background:#003087;">PayPal</span>
+                    <span class="pay-pill" style="background:#1a1f71;">VISA</span>
+                    <span class="pay-pill" style="background:#000;">⬛Pay</span>
+                </div>
+            </div>
+
+        </div>
+    </div><!-- end .cart-layout -->
+
+    <div class="trust-badges">
+        <div class="trust-item">
+            <div class="trust-icon"><i class="fas fa-lock"></i></div>
+            <div>
+                <div class="trust-title">Secure payment</div>
+                <div class="trust-sub">Have you ever finally just</div>
+            </div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon"><i class="fas fa-comment-dots"></i></div>
+            <div>
+                <div class="trust-title">Customer support</div>
+                <div class="trust-sub">Have you ever finally just</div>
+            </div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon"><i class="fas fa-truck"></i></div>
+            <div>
+                <div class="trust-title">Free delivery</div>
+                <div class="trust-sub">Have you ever finally just</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="saved-section">
+        <div class="saved-title">Saved for later</div>
+        <div class="saved-grid" id="saved-grid">
+
+            <div class="saved-card">
+                <div class="saved-img-box">
+                    <img src="../Image/tech/image 34.png" alt="GoPro Camera">
+                </div>
+                <div class="saved-card-body">
+                    <div class="saved-price">$99.50</div>
+                    <div class="saved-name">GoPro HER06 4K Action Camera - Black</div>
+                    <button class="btn-move-cart" onclick="moveToCart(this, 'GoPro HER06 4K Action Camera', 99.50)">
+                        <i class="fas fa-shopping-cart"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="saved-card">
+                <div class="saved-img-box">
+                    <img src="../Image/tech/phone.png" alt="iPhone">
+                </div>
+                <div class="saved-card-body">
+                    <div class="saved-price">$99.50</div>
+                    <div class="saved-name">GoPro HER06 4K Action Camera - Black</div>
+                    <button class="btn-move-cart" onclick="moveToCart(this, 'GoPro HER06 4K Camera', 99.50)">
+                        <i class="fas fa-shopping-cart"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="saved-card">
+                <div class="saved-img-box">
+                    <img src="../Image/tech/image 33.png" alt="Smart Watch">
+                </div>
+                <div class="saved-card-body">
+                    <div class="saved-price">$99.50</div>
+                    <div class="saved-name">GoPro HER06 4K Action Camera - Black</div>
+                    <button class="btn-move-cart" onclick="moveToCart(this, 'Smart Watch', 99.50)">
+                        <i class="fas fa-shopping-cart"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="saved-card">
+                <div class="saved-img-box">
+                    <img src="../Image/tech/image 86.png" alt="Laptop">
+                </div>
+                <div class="saved-card-body">
+                    <div class="saved-price">$99.50</div>
+                    <div class="saved-name">GoPro HER06 4K Action Camera - Black</div>
+                    <button class="btn-move-cart" onclick="moveToCart(this, 'Laptop', 99.50)">
+                        <i class="fas fa-shopping-cart"></i> Move to cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="discount-banner">
+        <div class="banner-streak"></div>
+        <div class="banner-text">
+            <p class="banner-heading">Super discount on more than 100 USD</p>
+            <p class="banner-sub">Have you ever finally just write dummy info</p>
+        </div>
+        <button class="btn-shop-now" onclick="window.location.href='gridview.html'">Shop now</button>
+    </div>
+
+</div><!-- end .page-wrapper -->
+
+<!-- Toast notification element -->
+<div class="toast" id="toast"></div>
+
+    <footer class="footer-main">
+        <div class="footer-grid">
+
+            <!-- Brand: Logo + tagline + social links -->
+            <div class="footer-brand">
+                <a href="#" class="logo-footer">
+                    <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <span>Brand</span>
+                </a>
+                <p class="brand-text">Best information about the company goes here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- About links -->
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Partnership links -->
+            <div class="footer-col">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Information / support links -->
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <!-- User account links -->
+            <div class="footer-col">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <!-- App download badges -->
+            <div class="footer-col">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <img src="../Layout/Misc/market-button.png" alt="App Store">
+                <img src="../Layout/Misc/Group.png" alt="Google Play">
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+<script src="../js/app.js"></script>
+<script src="../js/cart.js"></script>
+</body>
+</html>
+
+
+

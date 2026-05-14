@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web-detail page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    
+
+    <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-main-row">
+
+                <!-- Brand Logo -->
+                <a href="#" class="logo">
+                    <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <span>Brand</span>
+                </a>
+
+                <!-- Search Bar with Category Dropdown -->
+                <div class="search-container">
+                    <input type="text" placeholder="Search">
+                    <select class="category-dropdown">
+                        <option>All category</option>
+                    </select>
+                    <button class="search-btn">Search</button>
+                </div>
+
+               <div class="header-actions">
+    <a href="index.html" class="action-item"> <i class="fas fa-user"></i>
+        <span>Profile</span>
+    </a>
+    <a href="gridview.html" class="action-item">
+        <i class="fas fa-heart"></i>
+        <span>Orders</span>
+    </a>
+    <a href="cart.html" class="action-item">
+        <i class="fas fa-shopping-cart"></i>
+        <span>My cart</span>
+    </a>
+</div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <div class="container nav-flex">
+
+            <!-- Primary nav links -->
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-bars"></i> All category</a></li>
+                <li><a href="#">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Help <i class="fas fa-chevron-down"></i></a></li>
+            </ul>
+
+            <!-- Language and shipping country selector -->
+            <div class="nav-selectors">
+                <span>English, USD <i class="fas fa-chevron-down"></i></span>
+                <span style="margin-left: 20px;">
+                    Ship to <img src="../Layout1/Image/flags/f1.png" class="flag-img"> 
+
+                    <i class="fas fa-chevron-down"></i>
+                </span>
+            </div>
+
+        </div>
+    </nav>
+   
+    <div class="container">
+
+        <!-- Breadcrumb Trail -->
+        <div class="breadcrumbs">
+            <a href="#">Home</a> <i class="fas fa-chevron-right"></i>
+            <a href="#">Clothings</a> <i class="fas fa-chevron-right"></i>
+            <a href="#">Men's wear</a> <i class="fas fa-chevron-right"></i>
+            <span>Summer clothing</span>
+        </div>
+<div class="page-wrapper">
+
+    <div class="product-card">
+
+        <!-- LEFT: Product images -->
+        <div class="product-images">
+
+            <!-- Main large image -->
+            <div class="main-image">
+                <img src="../Layout/alibaba/Image/cloth/33.png" alt="Mens Long Sleeve T-shirt">
+            </div>
+
+            <!-- Thumbnail images strip -->
+            <div class="thumbnails">
+                <div class="thumb active">
+                    <img src="../Layout/alibaba/Image/cloth/33.png" alt="Thumb 1">
+                </div>
+                <div class="thumb">
+                    <img src="../Layout/alibaba/Image/cloth/34.png" alt="Thumb 2">
+                </div>
+                <div class="thumb">
+                    <img src="../Layout/alibaba/Image/cloth/35.png" alt="Thumb 3">
+                </div>
+                <div class="thumb">
+                    <img src="../Layout/alibaba/Image/cloth/36.png" alt="Thumb 4">
+                </div>
+                <div class="thumb">
+                    <img src="../Layout/alibaba/Image/cloth/37.png" alt="Thumb 5">
+                </div>
+            </div>
+        </div>
+
+        <!-- MIDDLE: Product info and specs -->
+        <div class="product-details">
+
+            <!-- Stock status -->
+            <div class="in-stock">
+                <i class="fas fa-check-circle"></i> In stock
+            </div>
+
+            <!-- Product name -->
+            <h1 class="product-title">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+
+            <!-- Rating, reviews, and sold count -->
+            <div class="rating-row">
+                <span class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </span>
+                <span class="rating-score">9.3</span>
+                <span class="rating-sep">•</span>
+                <i class="far fa-comment" style="color:var(--text-light)"></i>
+                <span>32 reviews</span>
+                <span class="rating-sep">•</span>
+                <i class="fas fa-shopping-bag" style="color:var(--text-light); font-size:12px;"></i>
+                <span>154 sold</span>
+            </div>
+
+            <!-- Quantity-based price tiers -->
+            <div class="price-tiers">
+                <div class="price-tier active">
+                    <div class="tier-price">$98.00</div>
+                    <div class="tier-qty">50-100 pcs</div>
+                </div>
+                <div class="price-tier">
+                    <div class="tier-price">$90.00</div>
+                    <div class="tier-qty">100-700 pcs</div>
+                </div>
+                <div class="price-tier">
+                    <div class="tier-price">$78.00</div>
+                    <div class="tier-qty">700+ pcs</div>
+                </div>
+            </div>
+
+            <!-- Specification rows -->
+            <div class="spec-table">
+                <div class="spec-row">
+                    <span class="spec-label">Price:</span>
+                    <span class="spec-value">Negotiable</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Type:</span>
+                    <span class="spec-value">Classic shoes</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Material:</span>
+                    <span class="spec-value">Plastic material</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Design:</span>
+                    <span class="spec-value">Modern nice</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Customization:</span>
+                    <span class="spec-value">Customized logo and design custom packages</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Protection:</span>
+                    <span class="spec-value">Refund Policy</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Warranty:</span>
+                    <span class="spec-value">2 years full warranty</span>
+                </div>
+            </div>
+
+            <div class="purchase-row" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:18px;padding-top:18px;border-top:1px solid var(--gray-border,#DEE2E7);">
+                <label style="display:flex;flex-direction:column;font-size:13px;color:#505050;font-weight:600;gap:4px;">
+                    Size
+                    <select id="size-select" style="padding:10px 12px;border:1px solid #DEE2E7;border-radius:6px;font-size:14px;min-width:110px;">
+                        <option value="S">Small</option>
+                        <option value="M" selected>Medium</option>
+                        <option value="L">Large</option>
+                        <option value="XL">X-Large</option>
+                        <option value="XXL">XX-Large</option>
+                    </select>
+                </label>
+                <label style="display:flex;flex-direction:column;font-size:13px;color:#505050;font-weight:600;gap:4px;">
+                    Quantity
+                    <div style="display:flex;align-items:center;border:1px solid #DEE2E7;border-radius:6px;overflow:hidden;">
+                        <button type="button" id="qty-minus" style="width:36px;height:38px;border:none;background:#F7F8FA;cursor:pointer;font-size:18px;">−</button>
+                        <input id="qty-input" type="number" min="1" value="1" style="width:54px;text-align:center;border:none;outline:none;font-size:14px;">
+                        <button type="button" id="qty-plus" style="width:36px;height:38px;border:none;background:#F7F8FA;cursor:pointer;font-size:18px;">+</button>
+                    </div>
+                </label>
+                <button id="btn-add-to-cart" type="button"
+                        style="background:#0D6EFD;color:#fff;border:none;border-radius:6px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer;height:38px;display:inline-flex;align-items:center;gap:8px;transition:background .2s,transform .1s;">
+                    <i class="fas fa-shopping-cart"></i> Add to Cart
+                </button>
+            </div>
+
+
+        </div>
+
+       
+
+        <div class="supplier-box">
+
+            <!-- Supplier avatar + company name -->
+            <div class="supplier-header">
+                <!-- Avatar: replace src with your supplier logo image -->
+                <div class="supplier-avatar">R</div>
+                <div>
+                    <div class="supplier-name">Supplier</div>
+                    <div class="supplier-company">Guanjoi Trading LLC</div>
+                </div>
+            </div>
+
+            <hr class="supplier-divider">
+
+           
+            <div class="supplier-meta">
+
+                <!-- Row 1: Country flag + location -->
+                <!-- Replace src with your flag image, e.g. Image/flags/germany.png -->
+                <div class="supplier-meta-item">
+                    <img src="../Layout1/Image/flags/f1.png" alt="Germany flag" class="flag-img">
+                    <span>Germany, Berlin</span>
+                </div>
+
+                <div class="supplier-meta-item">
+                    <img src="../Layout1/Image/flags/f.png" alt="Verified" class="meta-icon">
+                    <span>Verified Seller</span>
+                </div>
+
+                <div class="supplier-meta-item">
+                    <img src="../Layout1/Image/flags/s.png" alt="Worldwide shipping" class="meta-icon">
+                    <span>Worldwide shipping</span>
+                </div>
+
+            </div>
+
+            <button class="btn-inquiry" id="btn-inquiry">Send inquiry</button>
+            <button class="btn-seller-profile" id="btn-seller-profile">Seller's profile</button>
+
+            <!-- Save for later wishlist -->
+            <div class="save-later" id="btn-save-later">
+                <i class="far fa-heart" id="save-heart-icon"></i>
+                <span id="save-later-text">Save for later</span>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="bottom-section">
+
+        
+        <div class="description-panel">
+
+            <!-- Tab navigation -->
+            <div class="tab-nav">
+                <button class="tab-btn active">Description</button>
+                <button class="tab-btn">Reviews</button>
+                <button class="tab-btn">Shipping</button>
+                <button class="tab-btn">About seller</button>
+            </div>
+
+            <div class="tab-content">
+
+                <p class="desc-text">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+                    dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+                    nulla pariatur. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                    labore et dolore magna aliqua. Ut enim ad minim veniam,
+                    <br><br>
+                    Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                    reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+
+                <!-- Technical specification table -->
+                <table class="desc-specs-table">
+                    <tr>
+                        <td>Model</td>
+                        <td>#8786867</td>
+                    </tr>
+                    <tr>
+                        <td>Style</td>
+                        <td>Classic style</td>
+                    </tr>
+                    <tr>
+                        <td>Certificate</td>
+                        <td>ISO-898921212</td>
+                    </tr>
+                    <tr>
+                        <td>Size</td>
+                        <td>34mm x 450mm x 19mm</td>
+                    </tr>
+                    <tr>
+                        <td>Memory</td>
+                        <td>36GB RAM</td>
+                    </tr>
+                </table>
+
+                <!-- Feature bullet list with checkmarks -->
+                <ul class="feature-list">
+                    <li><i class="fas fa-check"></i> Some great feature name here</li>
+                    <li><i class="fas fa-check"></i> Lorem ipsum dolor sit amet, consectetur</li>
+                    <li><i class="fas fa-check"></i> Duis aute irure dolor in reprehenderit</li>
+                    <li><i class="fas fa-check"></i> Some great feature name here</li>
+                </ul>
+
+            </div>
+        </div>
+
+     
+        <div class="you-may-like">
+            <h4>You may like</h4>
+
+            <!-- Recommended product 1 -->
+            <div class="rec-item">
+                <div class="rec-thumb">
+                    <img src="../Layout/alibaba/Image/cloth/image 30.png" alt="Men Blazers Sets Elegant Formal">
+                </div>
+                <div class="rec-info">
+                    <div class="rec-name">Men Blazers Sets Elegant Formal</div>
+                    <div class="rec-price">$7.00 – $99.50</div>
+                </div>
+            </div>
+
+            <!-- Recommended product 2 -->
+            <div class="rec-item">
+                <div class="rec-thumb">
+                    <img src="../Layout/alibaba/Image/cloth/Bitmap.png" alt="Men Shirt Sleeve Polo Contrast">
+                </div>
+                <div class="rec-info">
+                    <div class="rec-name">Men Shirt Sleeve Polo Contrast</div>
+                    <div class="rec-price">$7.00 – $99.50</div>
+                </div>
+            </div>
+
+            <div class="rec-item">
+                <div class="rec-thumb">
+                    <img src="../Layout/alibaba/Image/cloth/2 1.png" alt="Apple Watch Series Space Gray">
+                </div>
+                <div class="rec-info">
+                    <div class="rec-name">Apple Watch Series Space Gray</div>
+                    <div class="rec-price">$7.00 – $99.50</div>
+                </div>
+            </div>
+
+            <div class="rec-item">
+                <div class="rec-thumb">
+                    <img src="../Layout/alibaba/Image/cloth/image 30.png" alt="Basketball Crew Socks Long Stuff">
+                </div>
+                <div class="rec-info">
+                    <div class="rec-name">Basketball Crew Socks Long Stuff</div>
+                    <div class="rec-price">$7.00 – $99.50</div>
+                </div>
+            </div>
+
+            <!-- Recommended product 5 -->
+            <div class="rec-item">
+                <div class="rec-thumb">
+                    <img src="../Layout/alibaba/Image/cloth/image 26.png" alt="New Summer Men's castrol T-Shirts">
+                </div>
+                <div class="rec-info">
+                    <div class="rec-name">New Summer Men's castrol T-Shirts</div>
+                    <div class="rec-price">$7.00 – $99.50</div>
+                </div>
+            </div>
+
+        </div>
+    </div><!-- end .bottom-section -->
+
+</div>
+
+    <div class="related-products">
+        <h3 class="related-title">Related products</h3>
+        <div class="related-grid">
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Layout/alibaba/Image/cloth/image 24.png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Image/tech/8.png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Image/tech/image 86.png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Layout/alibaba/Image/cloth/Bitmap (2).png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Image/tech/image 85.png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+            <div class="rel-card">
+                <div class="rel-img-box"><img src="../Image/interior/7.png" alt="Xiaomi Redmi 8 Original"></div>
+                <div class="rel-name">Xiaomi Redmi 8 Original</div>
+                <div class="rel-price">$32.00–$40.00</div>
+            </div>
+
+        </div>
+    </div>
+
+
+   <div class="discount-banner">
+        <div class="banner-streak"></div>
+        <div class="banner-text">
+            <p class="banner-heading">Super discount on more than 100 USD</p>
+            <p class="banner-sub">Have you ever finally just write dummy info</p>
+        </div>
+        <button class="btn-shop-now" id="btn-shop-now">Shop now</button>
+    </div>
+
+
+</div>
+
+    <footer class="footer-main">
+        <div class="footer-grid">
+
+            <!-- Brand: Logo + tagline + social links -->
+            <div class="footer-brand">
+                <a href="#" class="logo-footer">
+                    <div class="logo-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <span>Brand</span>
+                </a>
+                <p class="brand-text">Best information about the company goes here but now lorem ipsum is</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- About links -->
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Partnership links -->
+            <div class="footer-col">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+
+            <!-- Information / support links -->
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+
+            <!-- User account links -->
+            <div class="footer-col">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+
+            <!-- App download badges -->
+            <div class="footer-col">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <img src="../Layout/Misc/market-button.png" alt="App Store">
+                <img src="../Layout/Misc/Group.png" alt="Google Play">
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Footer Bottom Bar: copyright + language selector -->
+    <div style="background:#EFF2F4; padding:20px 0; border-top:1px solid var(--gray-border);">
+        <div class="container" style="display:flex; justify-content:space-between; font-size:14px; color:#606060;">
+            <p>© 2023 Ecommerce.</p>
+            <div>
+                <img src="../Layout1/Image/flags/US@2x.png" class="flag-img">  English
+                <i class="fas fa-chevron-up"></i>
+            </div>
+        </div>
+    </div>
+    <div class="page-wrapper">
+<script>
+  
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        });
+    });
+
+    const mainImg = document.querySelector('.main-image img');
+    document.querySelectorAll('.thumb').forEach(thumb => {
+        thumb.addEventListener('click', () => {
+            document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+            thumb.classList.add('active');
+            // Swap main image src to match clicked thumbnail
+            const thumbImg = thumb.querySelector('img');
+            if (mainImg && thumbImg) mainImg.src = thumbImg.src;
+        });
+    });
+ 
+    document.getElementById('btn-inquiry').addEventListener('click', () => {
+        alert('✅ Inquiry sent! The supplier will contact you shortly.');
+    });
+   
+    document.getElementById('btn-seller-profile').addEventListener('click', () => {
+        alert("🏪 Opening Seller's Profile...\n(Link your seller profile page here)");
+    });
+
+    let isSaved = false;
+    const saveLaterBtn  = document.getElementById('btn-save-later');
+    const saveHeartIcon = document.getElementById('save-heart-icon');
+    const saveLaterText = document.getElementById('save-later-text');
+
+    saveLaterBtn.addEventListener('click', () => {
+        isSaved = !isSaved;
+        if (isSaved) {
+            // Filled red heart = saved
+            saveHeartIcon.classList.replace('far', 'fas');
+            saveHeartIcon.style.color = '#e53935';
+            saveLaterText.textContent  = 'Saved!';
+        } else {
+            // Outline blue heart = unsaved
+            saveHeartIcon.classList.replace('fas', 'far');
+            saveHeartIcon.style.color = '';
+            saveLaterText.textContent  = 'Save for later';
+        }
+    });
+
+    (function () {
+        var qty = document.getElementById('qty-input');
+        var minus = document.getElementById('qty-minus');
+        var plus  = document.getElementById('qty-plus');
+        var add   = document.getElementById('btn-add-to-cart');
+        var size  = document.getElementById('size-select');
+        if (!qty || !add) return;
+
+        minus.addEventListener('click', function () { qty.value = Math.max(1, (parseInt(qty.value,10)||1) - 1); });
+        plus.addEventListener('click',  function () { qty.value = (parseInt(qty.value,10)||1) + 1; });
+        qty.addEventListener('input',   function () { if ((parseInt(qty.value,10)||0) < 1) qty.value = 1; });
+
+        add.addEventListener('click', function () {
+            var name  = (document.querySelector('.product-title') || {}).textContent || 'Product';
+            var price = parseFloat(((document.querySelector('.tier-price') || {}).textContent || '0').replace(/[^0-9.]/g,'')) || 0;
+            var image = ((document.querySelector('.main-image img') || {}).src) || '';
+            var q = parseInt(qty.value, 10) || 1;
+            var s = size ? size.value : '';
+
+            var cart = [];
+            try { cart = JSON.parse(localStorage.getItem('myCart')) || []; } catch (_) {}
+            var idx = cart.findIndex(function (i) { return i.name === name && i.size === s; });
+            if (idx > -1) cart[idx].quantity += q;
+            else cart.push({ name: name, price: price, image: image, quantity: q, size: s });
+            localStorage.setItem('myCart', JSON.stringify(cart));
+
+            add.textContent = '✓ Added to cart';
+            add.style.background = '#00B517';
+            setTimeout(function () {
+                add.innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
+                add.style.background = '#0D6EFD';
+            }, 1400);
+        });
+    })();
+
+</script>
+    
+
+<script src="../js/app.js"></script>
+</body>
+</html>
+
+<script>
+(function () {
+  'use strict';
+
+ 
+  document.querySelectorAll('.search-container, .search-wrapper, form').forEach(function (form) {
+    var input = form.querySelector('input[type="text"], input:not([type])');
+    var btn   = form.querySelector('.search-btn, button[type="submit"]');
+    if (!input || !btn) return;
+    function onSearch(e) {
+      if (e) e.preventDefault();
+      var q = (input.value || '').trim();
+      if (!q) { input.focus(); input.placeholder = 'Please enter a search term'; return; }
+      btn.textContent = 'Searching…';
+      setTimeout(function () { btn.textContent = 'Search'; }, 700);
+      console.log('[search] query =', q);
+    }
+    btn.addEventListener('click', onSearch);
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') onSearch(e); });
+  });
+
+
+  document.querySelectorAll('.newsletter-form, .newsletter-section').forEach(function (form) {
+    var emailInput = form.querySelector('input[type="email"], input[type="text"]');
+    var btn = form.querySelector('button');
+    if (!emailInput || !btn) return;
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var v = (emailInput.value || '').trim();
+      if (!EMAIL_RE.test(v)) {
+        emailInput.style.borderColor = '#E53935';
+        emailInput.focus();
+        alert('Please enter a valid email address.');
+        return;
+      }
+      emailInput.style.borderColor = '#00B517';
+      btn.textContent = 'Subscribed ✓';
+      btn.disabled = true;
+      setTimeout(function(){ btn.textContent = 'Subscribe'; btn.disabled = false;
+                              emailInput.value=''; emailInput.style.borderColor=''; }, 2000);
+    });
+  });
+
+  function getCart() { try { return JSON.parse(localStorage.getItem('myCart')) || []; } catch(_) { return []; } }
+  function cartCount() { return getCart().reduce(function(s,i){ return s + (i.quantity||1); }, 0); }
+  document.querySelectorAll('a, .nav-icon-item, .icon-item').forEach(function (el) {
+    var t = (el.textContent || '').toLowerCase();
+    if (t.indexOf('my cart') !== -1 || t.indexOf('cart') !== -1) {
+      if (el.tagName === 'A' && (!el.getAttribute('href') || el.getAttribute('href') === '#')) {
+        el.setAttribute('href', 'cart.html');
+      }
+      var n = cartCount();
+      if (n > 0 && !el.querySelector('.cart-count-badge')) {
+        var b = document.createElement('span');
+        b.className = 'cart-count-badge';
+        b.textContent = n;
+        b.style.cssText = 'background:#E53935;color:#fff;border-radius:999px;padding:1px 6px;font-size:11px;margin-left:4px;';
+        el.appendChild(b);
+      }
+    }
+  });
+})();
+</script>
